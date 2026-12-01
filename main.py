@@ -1,0 +1,6 @@
+"""Ponto de entrada do jogo para computador."""
+from scripts.game import Game
+
+
+if __name__ == "__main__":
+    Game().run()

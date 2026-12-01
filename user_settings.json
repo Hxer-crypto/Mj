@@ -1,0 +1,19 @@
+{
+  "music_on": true,
+  "sfx_on": true,
+  "master": 0.9,
+  "sfx_volume": 0.3,
+  "music_volumes": {
+    "menu_theme": 0.75,
+    "stage_1": 0.8,
+    "stage_2": 0.4,
+    "stage_3": 0.4,
+    "stage_4": 0.5,
+    "stage_5": 0.55,
+    "stage_6": 0.7,
+    "stage_7": 0.55,
+    "stage_8": 0.75,
+    "stage_9": 0.75,
+    "stage_10": 0.65
+  }
+}
